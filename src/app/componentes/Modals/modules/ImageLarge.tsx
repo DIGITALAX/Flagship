@@ -1,6 +1,7 @@
 import { ModalContext } from "@/app/providers";
 import Image from "next/legacy/image";
 import { FunctionComponent, JSX, useContext } from "react";
+import safeJsonLd from "@/app/lib/helpers/safeJsonLd";
 import { generateImageJsonLd, generateVideoJsonLd, generateAudioJsonLd } from "@/app/lib/helpers/generateMediaJsonLd";
 
 const ImageLarge: FunctionComponent = (): JSX.Element => {
@@ -38,7 +39,7 @@ const ImageLarge: FunctionComponent = (): JSX.Element => {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(mediaJsonLd),
+            __html: safeJsonLd(mediaJsonLd),
           }}
         />
       )}

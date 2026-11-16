@@ -1,5 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
-import { ApolloClient, InMemoryCache, HttpLink, gql } from "@apollo/client";
+import { ApolloClient, InMemoryCache, HttpLink } from "@apollo/client";
+import {
+  guardGraphqlRequest,
+  parseReadOnlyQuery,
+} from "@/app/lib/helpers/apiGuards";
 
 const serverPrintClient = new ApolloClient({
   link: new HttpLink({
@@ -10,14 +14,23 @@ const serverPrintClient = new ApolloClient({
 
 export async function POST(request: NextRequest) {
   try {
+    const blocked = guardGraphqlRequest(request, "graphql-print");
+    if (blocked) return blocked;
+
     const { query, variables } = await request.json();
 
     if (!query) {
       return NextResponse.json({ error: "Query is required" }, { status: 400 });
     }
 
+    const document = parseReadOnlyQuery(query);
+
+    if (!document) {
+      return NextResponse.json({ error: "Invalid query" }, { status: 400 });
+    }
+
     const result = await serverPrintClient.query({
-      query: gql(query),
+      query: document,
       variables: variables || {},
       fetchPolicy: "no-cache",
       errorPolicy: "all",

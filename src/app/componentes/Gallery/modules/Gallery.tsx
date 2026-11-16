@@ -4,6 +4,7 @@ import { INFURA_GATEWAY, INFURA_GATEWAY_INTERNAL, numberToItemTypeMap } from "..
 import { Creation, GalleryProps } from "../types/gallery.types";
 import { ModalContext } from "@/app/providers";
 import { generateCreativeWorkJsonLd } from "../../../lib/helpers/generateMediaJsonLd";
+import safeJsonLd from "../../../lib/helpers/safeJsonLd";
 
 const Gallery: FunctionComponent<GalleryProps> = ({
   more,
@@ -36,7 +37,7 @@ const Gallery: FunctionComponent<GalleryProps> = ({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
+            __html: safeJsonLd({
               "@context": "https://schema.org",
               "@graph": galleryJsonLd,
             }),

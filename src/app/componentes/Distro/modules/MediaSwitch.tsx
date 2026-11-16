@@ -3,6 +3,7 @@ import { FunctionComponent, JSX, useState } from "react";
 import Waveform from "./Waveform";
 import { MediaProps } from "../types/distro.types";
 import { INFURA_GATEWAY } from "@/app/lib/constants";
+import safeJsonLd from "@/app/lib/helpers/safeJsonLd";
 import { generateImageJsonLd, generateVideoJsonLd, generateAudioJsonLd } from "@/app/lib/helpers/generateMediaJsonLd";
 
 const MediaSwitch: FunctionComponent<MediaProps> = ({
@@ -55,7 +56,7 @@ const MediaSwitch: FunctionComponent<MediaProps> = ({
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{
-              __html: JSON.stringify(mediaJsonLd),
+              __html: safeJsonLd(mediaJsonLd),
             }}
           />
           <div id={keyValueVideo} style={classNameVideo}>
@@ -133,7 +134,7 @@ const MediaSwitch: FunctionComponent<MediaProps> = ({
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{
-              __html: JSON.stringify(mediaJsonLd),
+              __html: safeJsonLd(mediaJsonLd),
             }}
           />
           <Image
@@ -160,7 +161,7 @@ const MediaSwitch: FunctionComponent<MediaProps> = ({
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{
-              __html: JSON.stringify(mediaJsonLd),
+              __html: safeJsonLd(mediaJsonLd),
             }}
           />
           <Image

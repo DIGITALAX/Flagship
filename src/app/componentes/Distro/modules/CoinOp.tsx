@@ -4,6 +4,7 @@ import InteractBar from "./InteractBar";
 import PrintType from "./PrintType";
 import { CoinOpProps, PrintType as PrintTagType } from "../types/distro.types";
 import { ModalContext } from "@/app/providers";
+import safeJsonLd from "@/app/lib/helpers/safeJsonLd";
 import { Post } from "@lens-protocol/client";
 import {
   INFURA_GATEWAY_INTERNAL,
@@ -58,7 +59,7 @@ const CoinOp: FunctionComponent<CoinOpProps> = ({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(productJsonLd),
+            __html: safeJsonLd(productJsonLd),
           }}
         />
       )}

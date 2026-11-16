@@ -5,6 +5,7 @@ import MediaSwitch from "./MediaSwitch";
 import { ChromadinProps } from "../types/distro.types";
 import { Post } from "@lens-protocol/client";
 import { ModalContext } from "@/app/providers";
+import safeJsonLd from "@/app/lib/helpers/safeJsonLd";
 import { INFURA_GATEWAY, INFURA_GATEWAY_INTERNAL } from "@/app/lib/constants";
 import { generateCreativeWorkJsonLd } from "@/app/lib/helpers/generateMediaJsonLd";
 
@@ -38,7 +39,7 @@ const Chromadin: FunctionComponent<ChromadinProps> = ({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(chromadinJsonLd),
+            __html: safeJsonLd(chromadinJsonLd),
           }}
         />
       )}

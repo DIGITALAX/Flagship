@@ -9,6 +9,7 @@ import {
 import { INFURA_GATEWAY, INFURA_GATEWAY_INTERNAL, printTypeToString } from "@/app/lib/constants";
 import { Post } from "@lens-protocol/client";
 import { ModalContext } from "@/app/providers";
+import safeJsonLd from "@/app/lib/helpers/safeJsonLd";
 import { generateAudioJsonLd, generateImageJsonLd } from "@/app/lib/helpers/generateMediaJsonLd";
 
 const Listener: FunctionComponent<ListenerProps> = ({
@@ -72,7 +73,7 @@ const Listener: FunctionComponent<ListenerProps> = ({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(listenerJsonLd),
+            __html: safeJsonLd(listenerJsonLd),
           }}
         />
       )}

@@ -5,6 +5,9 @@ export const LOCALES: string[] = ["en", "es", "br", "ar"];
 
 export const RTL_LOCALES: string[] = ["ar"];
 
+export const RATE_LIMIT_WINDOW_MS: number = 60 * 1000;
+export const GRAPHQL_RATE_LIMIT_MAX_REQUESTS: number = 1200;
+export const MAX_GRAPHQL_QUERY_LENGTH: number = 10000;
 export const KINORA_QUEST_DATA: `0x${string}` =
   "0xB638b8e910f5852d9B2b69D250883EB3E8575092";
 export const INFURA_GATEWAY: string = "https://cdn.digitalax.xyz";

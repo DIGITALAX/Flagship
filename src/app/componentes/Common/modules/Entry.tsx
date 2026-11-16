@@ -10,6 +10,7 @@ import { INFURA_GATEWAY, INFURA_GATEWAY_INTERNAL } from "@/app/lib/constants";
 import useEntry from "../hooks/useEntry";
 import { ModalContext } from "@/app/providers";
 import { generateVideoJsonLd } from "@/app/lib/helpers/generateMediaJsonLd";
+import safeJsonLd from "@/app/lib/helpers/safeJsonLd";
 
 const Entry: FunctionComponent<{ dict: any }> = ({ dict }): JSX.Element => {
   const { shop, handleShop } = useEntry();
@@ -38,7 +39,7 @@ const Entry: FunctionComponent<{ dict: any }> = ({ dict }): JSX.Element => {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
+            __html: safeJsonLd({
               "@context": "https://schema.org",
               "@graph": videoJsonLd,
             }),

@@ -80,7 +80,10 @@ const connectors = [
   ...(shouldUseSafeConnector
     ? [
         safe({
-          allowedDomains: [/gnosis-safe.io$/, /app.safe.global$/],
+          allowedDomains: [
+            /^([a-z0-9-]+\.)?gnosis-safe\.io$/,
+            /^app\.safe\.global$/,
+          ],
         }),
       ]
     : []),
