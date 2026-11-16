@@ -52,13 +52,13 @@ Hold, trade, and insert $MONA throughout the ecosystem to channel the currents o
 In NPC Studio, it activates AI agents and the specific equipment you can run to create with them, rewarding innovation and reducing the idle time of creative processes. Within CoinOp, $MONA becomes an agent of commerce, allowing instant creation and acquisition of streetwear with real-world integration. It's the silent enforcer of The Manufactory's operations, executing design and fulfillment tasks with a precision that only a dedicated system token can provide.
 
 7. Kinora
-This open-source video player and SDK, extending the already potent functionality of Livepeer for decentralised video encoding, decoding, and distro, is your toolkit for crafting privacy-respecting, engaging video content. It's seamlessly integrated with web3 quests in the DIGITALAX ecosystem.
+This open-source video player and SDK, built on native video playback with on-chain video metrics, is your toolkit for crafting privacy-respecting, engaging video content. It's seamlessly integrated with web3 quests in the DIGITALAX ecosystem.
 
 Git clone its library to create entire platforms for video distro that speak to the web3 era.
 
 Whether watching the latest web3fashion show or streaming generative art instructionals, each video is an entry point into deeper ecosystem reach and engagement. Use the Kinora SDK to integrate these experiences into your decentralised projects as a replacement for centralised platforms, all while maintaining user-level encryption for every viewer's data.
 
-Kinora isn't just for creators and viewers; it's about a cultural shift to decentralised media in all its forms. With the power of Livepeer, integration of Vision Quests, and Lens Protocol, Kinora gives everyone a path to video distro that isn't just entertaining or distracting—it's an interactive journey with measurable metrics tailored to why you watch and create.
+Kinora isn't just for creators and viewers; it's about a cultural shift to decentralised media in all its forms. With the power of on-chain video metrics, integration of Vision Quests, and Lens Protocol, Kinora gives everyone a path to video distro that isn't just entertaining or distracting—it's an interactive journey with measurable metrics tailored to why you watch and create.
 
 8. Vision Quests
 When a user initiates a Vision Quest, they perform specific on-chain and off-chain tasks, each verified and logged within the DIGITALAX ecosystem. On completion, rewards are automatically distributed, with NFTs, tokens, and experience points reflecting their achievements and contributions.
@@ -133,7 +133,7 @@ Ethereum mainnet multi-sig. Active outbound transactions between 2020–22; tran
 The grant system in web3 is broken. Every builder knows it. We learnt that first-hand more than once, but still pushed out apps across some genuinely interesting tech.
 
 Lit Protocol, 2023: listener SDK and no-code PKP event tooling.
-Kinora with Livepeer, 2023: on-chain video quest SDK and app.
+Kinora, 2023: on-chain video metrics and quest SDK and app.
 Lens Protocol, 2024: Chromadin channel surfing, creator onboarding, Dial Pirate Radio S1&2.
 
 ---

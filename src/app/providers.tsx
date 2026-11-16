@@ -16,7 +16,7 @@ import {
   safe,
   walletConnect,
 } from "@wagmi/connectors";
-import { familyAccountsConnector } from "family";
+import { aaveAccountConnector } from "@aave/account";
 import { chains } from "@lens-chain/sdk/viem";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { FullScreenVideo } from "./componentes/Common/types/common.types";
@@ -76,7 +76,7 @@ const shouldUseSafeConnector =
   typeof window !== "undefined" && window.parent !== window;
 
 const connectors = [
-  familyAccountsConnector(),
+  aaveAccountConnector(),
   ...(shouldUseSafeConnector
     ? [
         safe({
