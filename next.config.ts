@@ -35,6 +35,7 @@ const nextConfig: NextConfig = {
       "@x402/extensions": false,
       "@x402/express": false,
       "@x402/fetch": false,
+      "@react-native-async-storage/async-storage": false,
     };
     return config;
   },

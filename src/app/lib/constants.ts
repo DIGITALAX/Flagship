@@ -4,6 +4,17 @@ import { PrintType } from "../componentes/Distro/types/distro.types";
 export const LOCALES: string[] = ["en", "es", "br", "ar"];
 
 export const RTL_LOCALES: string[] = ["ar"];
+export const RESTORE_URL = "https://restore.digitalax.xyz";
+export const RESTORE_BANNER_MS = 15000;
+export const PIXEL_MARKS: Record<string, string[]> = {
+  "́": ["00010", "00100"],
+  "̀": ["01000", "00100"],
+  "̂": ["00100", "01010"],
+  "̃": ["01001", "10110"],
+  "̈": ["01010", "01010"],
+  "̧": ["00100", "01000"],
+};
+export const PIXEL_BELOW: string[] = ["̧"];
 
 export const RATE_LIMIT_WINDOW_MS: number = 60 * 1000;
 export const GRAPHQL_RATE_LIMIT_MAX_REQUESTS: number = 1200;
